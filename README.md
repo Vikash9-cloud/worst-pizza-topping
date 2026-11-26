@@ -11,7 +11,7 @@ One funny line pitching the worst pizza topping imaginable, under 200 characters
 ## Run it
 
 ```sh
-cat entry.txt
+python3 main.py
 ```
 
 ---
